@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-1",
+      "description": "User avatar 1",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "imageHint": "person"
+    },
+    {
+      "id": "user-2",
+      "description": "User avatar 2",
+      "imageUrl": "https://picsum.photos/seed/user2/100/100",
+      "imageHint": "person"
+    },
+    {
+      "id": "user-3",
+      "description": "User avatar 3",
+      "imageUrl": "https://picsum.photos/seed/user3/100/100",
+      "imageHint": "person"
+    },
+    {
+      "id": "user-4",
+      "description": "User avatar 4",
+      "imageUrl": "https://picsum.photos/seed/user4/100/100",
+      "imageHint": "person"
+    },
+    {
+      "id": "user-5",
+      "description": "User avatar 5",
+      "imageUrl": "https://picsum.photos/seed/user5/100/100",
+      "imageHint": "person"
+    },
+    {
+      "id": "project-1",
+      "description": "Project image 1",
+      "imageUrl": "https://picsum.photos/seed/proj1/600/400",
+      "imageHint": "community event"
+    },
+    {
+      "id": "project-2",
+      "description": "Project image 2",
+      "imageUrl": "https://picsum.photos/seed/proj2/600/400",
+      "imageHint": "building renovation"
+    }
+  ]
 }
