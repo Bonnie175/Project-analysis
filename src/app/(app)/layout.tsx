@@ -19,6 +19,7 @@ import {
   LineChart,
   Settings,
   Church,
+  DollarSign,
 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -28,6 +29,7 @@ const navItems = [
   { href: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
   { href: '/projects', icon: Briefcase, label: 'Projects' },
   { href: '/tasks', icon: ClipboardCheck, label: 'Tasks' },
+  { href: '/finances', icon: DollarSign, label: 'Finances' },
   { href: '/discussions', icon: MessageSquare, label: 'Discussions' },
   { href: '/documents', icon: Folder, label: 'Documents' },
   { href: '/reports', icon: LineChart, label: 'Reports' },
@@ -52,7 +54,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           <SidebarMenu>
             {navItems.map((item) => (
               <SidebarMenuItem key={item.href}>
-                <Link href={item.href} passHref>
+                <Link href={item.href}>
                   <SidebarMenuButton
                     isActive={pathname === item.href}
                     tooltip={item.label}

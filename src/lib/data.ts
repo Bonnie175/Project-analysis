@@ -18,7 +18,7 @@ export type Task = {
 export type Project = {
   id: string;
   name: string;
-  status: 'On Track' | 'At Risk' | 'Off Track';
+  status: 'On Track' | 'At Risk' | 'Off Track' | 'Completed';
   dueDate: Date;
   progress: number;
   description: string;
@@ -69,9 +69,9 @@ export const projects: Project[] = [
   {
     id: 'proj-3',
     name: 'Youth Group Website Launch',
-    status: 'On Track',
+    status: 'Completed',
     dueDate: new Date(new Date().getFullYear(), 7, 20),
-    progress: 85,
+    progress: 100,
     description: 'Launch a new website for the youth group with event calendars and resources.'
   },
   {
@@ -99,7 +99,7 @@ export const tasks: Task[] = [
   { id: 'task-4', title: 'Get new plumbing quotes', status: 'In Progress', priority: 'High', assignee: users[4], dueDate: new Date(), project: 'Church Hall Renovation' },
   { id: 'task-5', title: 'Choose paint colors', status: 'To Do', priority: 'Low', dueDate: new Date(), project: 'Church Hall Renovation' },
   { id: 'task-6', title: 'Finalize website homepage design', status: 'Done', priority: 'Medium', assignee: users[2], dueDate: new Date(), project: 'Youth Group Website Launch' },
-  { id: 'task-7', title: 'Create content for "About Us" page', status: 'In Progress', priority: 'Medium', assignee: users[3], dueDate: new Date(), project: 'Youth Group Website Launch' },
+  { id: 'task-7', title: 'Create content for "About Us" page', status: 'Done', priority: 'Medium', assignee: users[3], dueDate: new Date(), project: 'Youth Group Website Launch' },
   { id: 'task-8', title: 'Launch volunteer recruitment campaign', status: 'To Do', priority: 'High', assignee: users[1], dueDate: new Date(), project: 'Charity Drive 2024' },
   { id: 'task-9', title: 'Research new financial software options', status: 'In Progress', priority: 'Medium', assignee: users[4], dueDate: new Date(), project: 'Financial System Upgrade' },
 ];
@@ -107,7 +107,7 @@ export const tasks: Task[] = [
 export const activities: Activity[] = [
   { id: 'act-1', user: users[1], action: 'completed task', target: 'Book main stage entertainment', timestamp: new Date(Date.now() - 2 * 60 * 60 * 1000) },
   { id: 'act-2', user: users[2], action: 'commented on', target: 'Church Hall Renovation', timestamp: new Date(Date.now() - 5 * 60 * 60 * 1000) },
-  { id: 'act-4', user: users[3], action: 'created task', target: 'Design marketing flyers', timestamp: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000) },
+  { id: 'act-4', user: users[3], action: 'completed task', target: 'Finalize website homepage design', timestamp: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000) },
   { id: 'act-5', user: users[0], action: 'created project', target: 'Financial System Upgrade', timestamp: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000) },
 ];
 
