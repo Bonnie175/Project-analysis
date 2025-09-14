@@ -53,7 +53,7 @@ Transactions:
 - Date: {{this.date}}
   Description: {{this.description}}
   Type: {{this.type}}
-  Amount: \${{this.amount}}
+  Amount: KSH{{this.amount}}
 {{/each}}
 
 Please generate a comprehensive audit report that includes the following sections:
