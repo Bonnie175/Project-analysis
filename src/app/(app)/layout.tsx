@@ -47,7 +47,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
               <Church className="h-5 w-5 text-primary-foreground" />
             </div>
-            <span className="text-lg font-semibold">Parish Pilot</span>
+            <span className="text-lg font-semibold">AIC Kiuani</span>
           </div>
         </SidebarHeader>
         <SidebarContent>
