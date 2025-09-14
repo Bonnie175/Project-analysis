@@ -32,6 +32,15 @@ export type Activity = {
   timestamp: Date;
 };
 
+export type Transaction = {
+    id: string;
+    projectId: string;
+    date: Date;
+    description: string;
+    amount: number;
+    type: 'income' | 'expense';
+};
+
 export const users: User[] = [
   { id: 'user-1', name: 'Admin', avatarUrl: '/avatars/01.png', initials: 'A' },
   { id: 'user-2', name: 'Maria Garcia', avatarUrl: '/avatars/02.png', initials: 'MG' },
@@ -98,7 +107,18 @@ export const tasks: Task[] = [
 export const activities: Activity[] = [
   { id: 'act-1', user: users[1], action: 'completed task', target: 'Book main stage entertainment', timestamp: new Date(Date.now() - 2 * 60 * 60 * 1000) },
   { id: 'act-2', user: users[2], action: 'commented on', target: 'Church Hall Renovation', timestamp: new Date(Date.now() - 5 * 60 * 60 * 1000) },
-  { id: 'act-3', user: users[4], action: 'updated status of', target: 'Get new plumbing quotes', timestamp: new Date(Date.now() - 24 * 60 * 60 * 1000) },
   { id: 'act-4', user: users[3], action: 'created task', target: 'Design marketing flyers', timestamp: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000) },
   { id: 'act-5', user: users[0], action: 'created project', target: 'Financial System Upgrade', timestamp: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000) },
+];
+
+export const transactions: Transaction[] = [
+    { id: 'txn-1', projectId: 'proj-1', date: new Date(new Date().getFullYear(), 5, 1), description: 'Vendor deposit - Bouncy Castle', amount: 200, type: 'expense' },
+    { id: 'txn-2', projectId: 'proj-1', date: new Date(new Date().getFullYear(), 5, 5), description: 'Sponsorship - Local Bakery', amount: 500, type: 'income' },
+    { id: 'txn-3', projectId: 'proj-1', date: new Date(new Date().getFullYear(), 5, 10), description: 'Permit Fees', amount: 150, type: 'expense' },
+    { id: 'txn-4', projectId: 'proj-2', date: new Date(new Date().getFullYear(), 4, 15), description: 'Initial contractor deposit', amount: 2000, type: 'expense' },
+    { id: 'txn-5', projectId: 'proj-2', date: new Date(new Date().getFullYear(), 5, 20), description: 'Plumbing materials', amount: 750, type: 'expense' },
+    { id: 'txn-6', projectId: 'proj-2', date: new Date(new Date().getFullYear(), 5, 22), description: 'Donation - Parishioner', amount: 1000, type: 'income' },
+    { id: 'txn-7', projectId: 'proj-3', date: new Date(new Date().getFullYear(), 6, 1), description: 'Web hosting subscription', amount: 120, type: 'expense' },
+    { id: 'txn-8', projectId: 'proj-4', date: new Date(new Date().getFullYear(), 6, 5), description: 'Printing for donation envelopes', amount: 250, type: 'expense' },
+    { id: 'txn-9', projectId: 'proj-5', date: new Date(new Date().getFullYear(), 6, 10), description: 'Software license consultation', amount: 500, type: 'expense' },
 ];
